@@ -12,7 +12,7 @@ from sqlalchemy import select
 from sqlalchemy.ext.asyncio import AsyncSession
 
 import models
-from config import Settings as settings
+from config import settings
 from database import get_db
 
 password_hash = PasswordHash.recommended()
