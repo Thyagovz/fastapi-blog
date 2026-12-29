@@ -37,9 +37,9 @@
   import { escapeHtml, formatDate } from '/static/js/utils.js';
 
   // Pagination state - initialized from server-rendered values
-  let currentOffset = "{{ limit }}";  // Start after server-rendered posts
-  const limit = "{{ limit }}";
-  let hasMore = "{{ 'true' if has_more else 'false' }}";
+  let currentOffset = {{ limit }} ;  // Start after server-rendered posts
+  const limit = {{ limit }};
+  let hasMore = {{ 'true' if has_more else 'false' }};
 
   const postsContainer = document.getElementById('postsContainer');
   const loadMoreBtn = document.getElementById('loadMoreBtn');
